@@ -2,10 +2,14 @@
 ## Malformed packets
 At this moment (3.09.2021) waterfall and bungeecord malformed packets attacks seems to be viable. Sending lot of malformed packets result with huge lag and during the attacks no one can handshake or join to the server. Didn't test result of attack when being on server.
 Known protection is using protected proxy engine.
+
 **Free:**
 * Flamecord
+
 **Paid:**
+
 * Guardspigot (tested)
+
 Also lot of paid forks should block this attack but i wouldn't place them here because i didn't test them
 ## Nullping
 Patched in bungeecord in dec 2018
