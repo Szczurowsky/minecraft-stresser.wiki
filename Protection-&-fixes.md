@@ -16,4 +16,4 @@ Also lot of paid forks should block this attack but i wouldn't place them here b
 Patched in bungeecord in dec 2018
 
 ## Big Handshake
-Waterfall and bungeecord seems blocked and unjoinable during the attack. When turned from better PC/Server with high bandwith could be killable. Flamecord firewalling IP but uses much higher CPU ammount. GuardHexa stays with very low CPU usage (0.18% when waterfall over 40, flamecord over 100%) propably didnt feel it. Another paid forks could have same result.
+Waterfall and bungeecord seems blocked and unjoinable during the attack. When turned from better PC/Server with high bandwith could be killable. Flamecord firewalling IP but uses much higher CPU ammount. GuardHexa stays with very low CPU usage (0.18% when waterfall over 40, flamecord over 100%) propably didnt feel it. Another paid forks could work much better than flamecord or stay with low CPU usage.
