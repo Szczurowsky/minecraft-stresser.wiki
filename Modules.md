@@ -5,3 +5,6 @@ Tool sends lot of malformed packets - packet with id `0x03` which is not expecte
 
 ## Null ping (null_ping)
 Tool is sending handshake with wrong next state. Server expects 1 or 2 but we're sending wrong number - 69.
+
+## Big Handshake (big_handshake)
+Tool is sending lots of huge handshake packet. Sended packet is much bigget than usual packet.
