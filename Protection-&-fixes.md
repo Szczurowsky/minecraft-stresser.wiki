@@ -20,3 +20,6 @@ Waterfall and bungeecord seems blocked and unjoinable during the attack. When tu
 
 ## Login spam
 Proxies like bungeecord or flamecord seems to be protected against this attack. Paperspigot just getting huge CPU usage and console spam. Could be overkill and lag server.
+
+## Double login
+Proxies like bungee throws an IllegalStateException warning. Paperspigot throws an exception.
