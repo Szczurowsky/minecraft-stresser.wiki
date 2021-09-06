@@ -11,3 +11,6 @@ Tool is sending lots of huge handshake packet. Sended packet is much bigget than
 
 ## Login spam (login_spam)
 Tool is sending huge ammount of correct handshake packet and later login start packet with normal name - mc.
+
+## Double login (double_login)
+Same as login spam but with doubled login start packet
