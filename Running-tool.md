@@ -11,3 +11,5 @@ Basicly you just python script with few options:
 * **-p** - Port of tested server
 * **-pps** - Number of packets that will be sent per second
 * **-m** - Name of used module
+Optional:
+* **-pv** - Protocol version. Some module requires correct protocol version for example login_spam
