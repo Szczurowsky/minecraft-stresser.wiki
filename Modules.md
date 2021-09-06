@@ -10,4 +10,4 @@ Tool is sending handshake with wrong next state. Server expects 1 or 2 but we're
 Tool is sending lots of huge handshake packet. Sended packet is much bigget than usual packet.
 
 ## Login spam (login_spam)
-Tool is sending huge ammount of correct handshake packet and later login start packet with normal name - mc
+Tool is sending huge ammount of correct handshake packet and later login start packet with normal name - mc.
